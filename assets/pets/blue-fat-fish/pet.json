@@ -1,0 +1,66 @@
+{
+  "id": "blue-fat-fish",
+  "displayName": "蓝色大肥鱼",
+  "description": "高帧率原创桌宠。",
+  "format": "dsh-grid-v1",
+  "image": "atlas.png",
+  "cellWidth": 192,
+  "cellHeight": 208,
+  "columns": 121,
+  "actions": {
+    "idle": {
+      "frames": 103,
+      "durationMs": 48,
+      "cellWidth": 192,
+      "cellHeight": 208
+    },
+    "running-right": {
+      "frames": 116,
+      "durationMs": 40,
+      "cellWidth": 192,
+      "cellHeight": 208
+    },
+    "running-left": {
+      "frames": 116,
+      "durationMs": 40,
+      "cellWidth": 192,
+      "cellHeight": 208
+    },
+    "waving": {
+      "frames": 121,
+      "durationMs": 48,
+      "cellWidth": 192,
+      "cellHeight": 208
+    },
+    "jumping": {
+      "frames": 79,
+      "durationMs": 48,
+      "cellWidth": 230,
+      "cellHeight": 250
+    },
+    "failed": {
+      "frames": 121,
+      "durationMs": 48,
+      "cellWidth": 192,
+      "cellHeight": 208
+    },
+    "waiting": {
+      "frames": 121,
+      "durationMs": 48,
+      "cellWidth": 192,
+      "cellHeight": 208
+    },
+    "running": {
+      "frames": 86,
+      "durationMs": 20,
+      "cellWidth": 192,
+      "cellHeight": 208
+    },
+    "review": {
+      "frames": 85,
+      "durationMs": 48,
+      "cellWidth": 192,
+      "cellHeight": 208
+    }
+  }
+}
