@@ -123,11 +123,11 @@ npm run typecheck:client
 npm run build
 ```
 
-高帧率 `blue-fat-fish` 图集通过 `scripts/build-blue-fat-fish.py` 从 `art-source/whale-girl` 源素材重建。
+高帧率 `blue-fat-fish` 图集通过 `scripts/build-blue-fat-fish.py` 从本地 `art-source/whale-girl` 源素材重建。`art-source/` 不提交到公开仓库，仓库里提交的是构建好的 `assets/pets/blue-fat-fish/atlas.png`。
 
 ---
 
 ## 素材版权
 
 - 插件代码：MIT，继承自 [sereinmono/dsh-desktop-pet](https://github.com/sereinmono/dsh-desktop-pet)。
-- `assets/pets/blue-fat-fish/` 与 `art-source/`：原创素材。
+- `assets/pets/blue-fat-fish/`：原创素材（随仓库发布）。`art-source/`：原创源素材，仅在本地保留。

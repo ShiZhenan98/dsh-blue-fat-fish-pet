@@ -71,9 +71,9 @@ npm run typecheck:client
 npm run build
 ```
 
-The high-framerate atlas is rebuilt with `scripts/build-blue-fat-fish.py` from `art-source/whale-girl`.
+The high-framerate atlas is rebuilt with `scripts/build-blue-fat-fish.py` from the local `art-source/whale-girl` folder. `art-source/` is kept out of the public repository; the built `assets/pets/blue-fat-fish/atlas.png` is committed instead.
 
 ## Asset license
 
 - Plugin code: MIT, inherited from [sereinmono/dsh-desktop-pet](https://github.com/sereinmono/dsh-desktop-pet).
-- `assets/pets/blue-fat-fish/` and `art-source/`: original art.
+- `assets/pets/blue-fat-fish/`: original art (published). `art-source/`: original source material, kept local-only.
